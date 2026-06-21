@@ -1,0 +1,9 @@
+# Ignore frontend
+frontend/
+
+# Optional
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/

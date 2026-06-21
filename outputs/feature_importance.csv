@@ -1,0 +1,27 @@
+feature,importance
+risk_score,0.20854148511112652
+station_frequency,0.18388806184196566
+event_density,0.12520741374904634
+junction_frequency,0.09989850534678917
+zone_frequency,0.06957506836507474
+event_cause_vehicle_breakdown,0.05270262879908034
+event_type_planned,0.047757288582381256
+event_cause_tree_fall,0.04309404162157099
+event_type_unplanned,0.03856089477563343
+priority_Low,0.02122626506155077
+priority_High,0.01994832294480284
+event_cause_construction,0.019698582276913217
+event_cause_pot_holes,0.015994434569059558
+event_cause_accident,0.013109992989706207
+event_cause_others,0.008971773631876609
+event_cause_congestion,0.008052769502270593
+event_cause_water_logging,0.00684450375411605
+event_cause_road_conditions,0.0049103698461741875
+event_cause_public_event,0.00484584524561056
+event_cause_procession,0.0027504340308052693
+event_cause_protest,0.0017827077662125545
+event_cause_vip_movement,0.0015252157927860316
+event_cause_Debris,0.0006259540123446585
+event_cause_debris,0.0002611566564731087
+event_cause_test_demo,0.0001222409287263629
+event_cause_Fog / Low Visibility,0.00010404279790283517
